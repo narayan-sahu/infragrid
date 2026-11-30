@@ -1,0 +1,9 @@
+framework:
+  - terraform
+
+skip-path:
+  - ".terraform"
+
+# First scan only: report findings without failing. Switched to hard-fail
+# after every finding has a decision (fix or documented exception).
+soft-fail: true

@@ -3,7 +3,7 @@
 module "environment" {
   source = "../../modules/environment"
 
-  environment = "run"
+  environment   = "run"
   project_id  = var.project_id
   region      = var.region
   zone        = var.zone
